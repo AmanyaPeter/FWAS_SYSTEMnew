@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap');
+
 :root {
   --ink: #0f1117;
   --ink2: #2a2d3a;
@@ -214,7 +216,7 @@ tr:hover td { background: var(--surface2); }
   display: flex; align-items: center; justify-content: space-between;
 }
 .modal-title { font-family: 'DM Serif Display', serif; font-size: 20px; }
-.modal-close { font-size: 22px; cursor: pointer; color: var(--muted); line-height: 1; }
+.modal-close { font-size: 22px; cursor: pointer; color: var(--muted); line-height: 1.0; }
 .modal-close:hover { color: var(--red); }
 .modal-body { padding: 24px; }
 .modal-foot { padding: 16px 24px; border-top: 1.5px solid var(--border); display: flex; gap: 10px; justify-content: flex-end; }
@@ -271,6 +273,7 @@ tr:hover td { background: var(--surface2); }
   width: 30px; height: 30px; border-radius: 6px; border: none; cursor: pointer;
   display: flex; align-items: center; justify-content: center; font-size: 14px;
   transition: all .15s;
+  text-decoration: none;
 }
 .icon-btn.edit { background: var(--accent-light); color: var(--accent); }
 .icon-btn.edit:hover { background: var(--accent); color: #fff; }
